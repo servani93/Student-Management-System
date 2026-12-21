@@ -1,0 +1,362 @@
+{
+    "staff": {
+        "ADMVK267Z": {
+            "staff_user_id": "ADMVK267Z",
+            "role": "admin",
+            "name": "Lakshmi",
+            "phone": "9000000000",
+            "branch": null
+        },
+        "LECYZMVMH": {
+            "staff_user_id": "LECYZMVMH",
+            "role": "lecturer",
+            "name": "Dawkiag Jonam",
+            "phone": "8000000000",
+            "branch": "DILSHUKNAGAR"
+        },
+        "MEN8ICPY1": {
+            "staff_user_id": "MEN8ICPY1",
+            "role": "mentor",
+            "name": "M Ihtaws",
+            "phone": "9888888888",
+            "branch": "DILSHUKNAGAR"
+        }
+    },
+    "students": {
+        "STUMM5IYZ": {
+            "student_user_id": "STUMM5IYZ",
+            "registered": true,
+            "name": "Stuti",
+            "phone": "6777777777",
+            "details": [
+                "Data Analytics",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUCNTQGO": {
+            "student_user_id": "STUCNTQGO",
+            "registered": true,
+            "name": "Rahul",
+            "phone": "6677777777",
+            "details": [
+                "Data Analytics",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUAMLN7H": {
+            "student_user_id": "STUAMLN7H",
+            "registered": true,
+            "name": "Sontosh",
+            "phone": "6667777777",
+            "details": [
+                "Data Analytics",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUN28001": {
+            "student_user_id": "STUN28001",
+            "registered": true,
+            "name": "Arjun",
+            "phone": "6666777777",
+            "details": [
+                "Data Analytics",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUVESPZ8": {
+            "student_user_id": "STUVESPZ8",
+            "registered": true,
+            "name": "Karan",
+            "phone": "6666677777",
+            "details": [
+                "Data Analytics",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUSPBL3K": {
+            "student_user_id": "STUSPBL3K",
+            "registered": true,
+            "name": "Saraswati",
+            "phone": "6666667777",
+            "details": [
+                "Data Analytics",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STURRWEYU": {
+            "student_user_id": "STURRWEYU",
+            "registered": true,
+            "name": "Rose",
+            "phone": "6666666777",
+            "details": [
+                "Data Analytics",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STU1QQ27R": {
+            "student_user_id": "STU1QQ27R",
+            "registered": true,
+            "name": "Sarala",
+            "phone": "6666666677",
+            "details": [
+                "Data Analytics",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STULGGGSY": {
+            "student_user_id": "STULGGGSY",
+            "registered": true,
+            "name": "Sunil",
+            "phone": "6666666667",
+            "details": [
+                "Data Analytics",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUJOUCJB": {
+            "student_user_id": "STUJOUCJB",
+            "registered": true,
+            "name": "Bheem",
+            "phone": "6666666668",
+            "details": [
+                "Data Analytics",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUT31URW": {
+            "student_user_id": "STUT31URW",
+            "registered": true,
+            "name": "Ahmedh",
+            "phone": "6666666688",
+            "details": [
+                "Data Science",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUVS7XYL": {
+            "student_user_id": "STUVS7XYL",
+            "registered": true,
+            "name": "Zoya",
+            "phone": "6666666888",
+            "details": [
+                "Data Science",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUOQ1ZHL": {
+            "student_user_id": "STUOQ1ZHL",
+            "registered": true,
+            "name": "Kushi",
+            "phone": "6666668888",
+            "details": [
+                "Data Science",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUPV08FB": {
+            "student_user_id": "STUPV08FB",
+            "registered": true,
+            "name": "Afreen",
+            "phone": "6666688888",
+            "details": [
+                "Data Science",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STU9KPEAT": {
+            "student_user_id": "STU9KPEAT",
+            "registered": true,
+            "name": "Zahir",
+            "phone": "6666888888",
+            "details": [
+                "Data Science",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STU9C808X": {
+            "student_user_id": "STU9C808X",
+            "registered": true,
+            "name": "Ranveer",
+            "phone": "6668888888",
+            "details": [
+                "Data Science",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STURFS39D": {
+            "student_user_id": "STURFS39D",
+            "registered": true,
+            "name": "Aisha",
+            "phone": "6688888888",
+            "details": [
+                "Data Science",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STU2LT0CL": {
+            "student_user_id": "STU2LT0CL",
+            "registered": true,
+            "name": "Armaan",
+            "phone": "6888888888",
+            "details": [
+                "Data Science",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUBWJPCH": {
+            "student_user_id": "STUBWJPCH",
+            "registered": true,
+            "name": "Tihor",
+            "phone": "6988888888",
+            "details": [
+                "Data Science",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        },
+        "STUZ2E5UW": {
+            "student_user_id": "STUZ2E5UW",
+            "registered": true,
+            "name": "Ayves",
+            "phone": "6998888888",
+            "details": [
+                "Data Science",
+                1,
+                "DILSHUKNAGAR"
+            ],
+            "attendance": {},
+            "Exam": {},
+            "Quiz": {},
+            "remarks": []
+        }
+    },
+    "courses": [
+        "Data Science",
+        "Data Analytics"
+    ],
+    "branches": [
+        "DILSHUKNAGAR"
+    ],
+    "classes": {},
+    "otps": {},
+    "sessions": {
+        "42dd1c4699baf23451971f8090c9ac0ec20ea58996736da349e8fe744a12fdf0": {
+            "role": "admin",
+            "user_id": "ADMVK267Z",
+            "expires": 1797752646.9354646
+        }
+    },
+    "combined": {
+        "CMBHKZ2QV": {
+            "id": "CMBHKZ2QV",
+            "name": "Batch 1",
+            "courses": [
+                "Data Science",
+                "Data Analytics"
+            ],
+            "batch": 1,
+            "branch": "DILSHUKNAGAR",
+            "lecturer_id": "LECYZMVMH",
+            "mentor_id": "MEN8ICPY1",
+            "start": "2026-10-01",
+            "end": null,
+            "status": "Active",
+            "split_on": null
+        }
+    },
+    "alumni": {}
+}
