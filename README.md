@@ -61,4 +61,4 @@ To start fresh, delete `sms_institute.json` and use the **First Admin Setup** ta
 - Deployment for coaching institutes
 
 ## Author
-<Your name> · [LinkedIn](<link>) · [GitHub](<link>)
+Sevya Sri Servani · [LinkedIn](https://www.linkedin.com/in/sevya-sri-servani-vajrala-449aa99a) · [GitHub](https://github.com/servani93)
